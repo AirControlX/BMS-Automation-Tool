@@ -1,0 +1,16 @@
+Description,ModbusRegister,Read/Write,Run1,Run2
+"Turns the AC On/Off via BMS (0 = Off, 1 = On)",1,R/W,1,1
+"Set the Supply Fan Mode (1 = Low, 2 = Medium, 3 = High, 4 = Auto)",4,R/W,3,1
+"Reset Air Filter Notification (0 = Off, 1 = Reset)",6,R/W,1,1
+Set Air Filter Notification Timer (Hr),7,R/W,735,735
+"Mode of Operation (1 = Heat Only, 2 = Cool Only, 3 = Auto Changeover, 4 = Fan Only, 5 = Dry)",101,R/W,1,2
+Set Master Setpoint Temperature (0.1 °C),102,R/W,190,250
+"Set Supply Fan Controls (0 = Standard, 1 = Continuous)",105,R/W,1,0
+"Set Turbo Mode (0 = Off, 1 = On)",109,R/W,1,0
+"Set Quiet Mode (0 = Off, 1 = On)",110,R/W,1,0
+"Alarm Output (0 = Off, 1 = On)",503,R,450,650
+"BMS Demand Mode (0 = No BMS, 1 = Basic, 2 = Advanced)",505,R,1,1
+"Air Filter Notification (0 = Off, 1 = On)",506,R,0,1
+Air Filter Run Timer (Hr),509,R,1,0
+Actual System Running Capacity (0.1 %),801,R,0,0
+Room Temperature (0.1 °C),851,R,0,0

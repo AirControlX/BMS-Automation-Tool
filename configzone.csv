@@ -1,0 +1,5 @@
+Description,ModbusRegister,Read/Write,Run1,Run2,Run 3,Run4,Run5,Run6,Run7,Run8,Run9,Run10,Run11,Run12,Run13,Run14
+Zone 1,5001,R/W,1,0,1,0,1,0,0,1,0,0,1,0,1,1
+Zone 2,5002,R/W,0,1,1,0,0,1,0,0,1,0,0,1,1,1
+Zone 3,5003,R/W,0,0,0,1,1,1,0,0,0,1,1,1,1,1
+Zone 4,5004,R/W,0,0,0,0,0,0,1,1,1,1,1,1,1,0

@@ -1,0 +1,40 @@
+Description	ModbusRegister	Read/Write	NewValue
+"Turns the AC On/OFF via BMS (0=Off, 1=On)"	1	R/W	0
+"Set the Supply Fan Mode (1=Low, 2=Medium, 3=High, 4=Auto)"	4	R/W	1
+"Reset Air Filter Notification (0=Off, 1=Reset)"	6	R/W	0
+Set Air Filter Notification Timer (Hr)	7	R/W	1000
+"Mode of Operation (1=Heat Only, 2=Cool Only, 3=Auto Changeover, 4=Fan Only, 5=Dry)"	101	R/W	3
+Set Master Setpoint Temperature (0.1°C)	102	R/W	220
+"Set Supply Fan Controls (0=Standard, 1=Continuous)"	105	R/W	0
+"Set Turbo Mode (0=Off, 1=On)"	109	R/W	0
+"Set Quiet Mode (0=Off, 1=On)"	110	R/W	0
+Set System Capacity Demand (0.1%)	201	R/W	500
+"Set Heat Request (0=Off, 1=On)"	202	R/W	0
+Set Supply Fan Speed Demand (0.1%)	203	R/W	500
+Set Damper Output (0.1V)	204	R/W	50
+Target Airflow	307	R/W	1000
+"Enable Volumetric Airflow (0=Single/3 speed, 1=Volumetric Airflow Enable)"	308	R/W	0
+Indoor Pressure Filter Level Warning	310	R/W	1000
+Reduced Airflow Speed (0.1%)	316	R/W	500
+"Enable Outside Air Damper (0=Off, 1=On)"	340	R/W	0
+"Enable Economiser (0=Off, 1=On)"	341	R/W	0
+Enable Humidity Control	342	R/W	0
+"Humidity Sensor Configuration (0=Outdoor, 1=Outdoor & Indoor)"	343	R/W	0
+"Moisture Control Config (0=Moisture, 1=Enthalpy)"	344	R/W	0
+"Enable CO₂ Control (0=Off, 1=On)"	345	R/W	0
+Economiser Temperature Difference (0.1°C)	351	R/W	50
+Economiser Outside Min Temperature (0.1°C)	352	R/W	150
+Economiser Outside Max Temperature (0.1°C)	353	R/W	200
+Economiser Minimum Damper	354	R/W	50
+Economiser Maximum Damper	355	R/W	50
+Economiser Outside Max Humidity (.1 %)	356	R/W	500
+Economiser Outside Max Moisture (0.1 x g/kg)	357	R/W	500
+Economiser Outside Max Dew Point (0.1 x kJ/kg)	358	R/W	500
+Economiser Outside Max Enthalpy (0.1 x kJ/kg)	359	R/W	500
+Economiser Enthalpy Delta (0.1°C)	360	R/W	50
+Economiser CO₂ Low Level	361	R/W	500
+Economiser CO₂ High Level	362	R/W	500
+Economiser CO₂ Minimum Damper	363	R/W	50
+Economiser CO₂ Maximum Damper	364	R/W	50
+"Activate Supply Air Temperature control Mode (0: Disable SAT control mode, 1: Enable SAT control Mode)"	365	R/W	0
+"RS1 Weighing Offset (0: Internal and Room Air, 1024: Internal and Supply Air, 2048: BMS and Room Air, 3072: BMS and Supply Air)"	366	R/W	0

@@ -1,0 +1,11 @@
+connection=Serial Port
+usb serial port=COM4
+baud rate=19200
+bytesize=8
+parity=even
+stopbits=1
+resonse timeout(ms)=1000
+delay between polls(ms)=100
+run_type=continuous
+delay_before_check(s)=60
+delay_between_polls(ms)=500
